@@ -1,0 +1,46 @@
+.search-bar {
+    width: 500px;
+
+    .search-input {
+        display: flex;
+
+        input {
+            flex: 1;
+            height: 36px;
+            padding: 0 10px;
+            border: 2px solid #e4393c;
+            outline: none;
+        }
+
+        button {
+            width: 80px;
+            background: #e4393c;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+
+            &:hover {
+                background: #c81623;
+            }
+        }
+    }
+
+    .hot-words {
+        margin-top: 8px;
+
+        a {
+            margin-right: 12px;
+            font-size: 12px;
+            color: #666;
+            cursor: pointer;
+
+            &.red {
+                color: #e4393c;
+            }
+
+            &:hover {
+                color: #e4393c;
+            }
+        }
+    }
+}

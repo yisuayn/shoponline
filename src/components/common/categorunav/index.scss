@@ -1,0 +1,44 @@
+.category-nav {
+    height: 44px;
+    background: #333;
+    padding: 0 8% 0 7.5%;
+
+    .container {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+
+    .all-categories {
+        width: 200px;
+        background: #e4393c;
+        color: #fff;
+        text-align: center;
+        line-height: 44px;
+        cursor: pointer;
+
+        i {
+            margin-left: 8px;
+        }
+    }
+
+    .nav-items {
+        // flex: 1;
+        margin-left: 20px;
+
+        a {
+            padding: 13px 29px;
+            color: #fff;
+            cursor: pointer;
+
+            &:hover {
+                color: #e4393c;
+            }
+        }
+    }
+}
+@media (max-width: 1024px) {
+    .category-nav{
+        padding: 0;
+    }
+}

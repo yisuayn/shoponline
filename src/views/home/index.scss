@@ -1,0 +1,16 @@
+.main{
+    .maincontainer{
+        display: flex;
+        .sidebar{
+            padding-left: 7.5%;
+        }
+        .banner{
+            width: 950px;
+            height: 400px;
+        }
+    }
+    .news{
+        max-width: 295px;
+        max-height: 400px;
+    }
+}
